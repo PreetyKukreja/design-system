@@ -1,0 +1,69 @@
+:root {
+  /* Core neutrals — Stripe/Linear aesthetic */
+  --bg: #fafafa;
+  --surface: #ffffff;
+  --surface-2: #f5f5f5;
+  --border: #e5e5e5;
+
+  --text: #0a0a0a;
+  --text-muted: #737373;
+  --text-faint: #a3a3a3;
+
+  /* Accent */
+  --accent: #4f46e5;
+  --accent-contrast: #ffffff;
+
+  /* Accent scale (generator overrides) */
+  --accent-50: #f2f1ff;
+  --accent-100: #e3e1ff;
+  --accent-200: #c8c4ff;
+  --accent-300: #a9a2ff;
+  --accent-400: #8a7fff;
+  --accent-500: #6a5ff1;
+  --accent-600: #4f46e5;
+  --accent-700: #3f37c3;
+  --accent-800: #312c99;
+  --accent-900: #241f6f;
+  --accent-950: #19154b;
+
+  /* Semantic */
+  --success: #047857;
+  --warning: #b45309;
+  --error: #b91c1c;
+
+  /* System */
+  --focus: color-mix(in oklab, var(--accent) 58%, white);
+  --ring: color-mix(in oklab, var(--accent) 32%, transparent);
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+
+  --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-2: 0 4px 12px rgba(0, 0, 0, 0.08);
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.45, 0, 0.55, 1);
+  --dur-1: 120ms;
+  --dur-2: 160ms;
+  --dur-3: 180ms;
+}
+
+.dark {
+  /* Neutrals — dark */
+  --bg: #0a0a0a;
+  --surface: #141414;
+  --surface-2: #1a1a1a;
+  --border: #262626;
+
+  --text: #fafafa;
+  --text-muted: #a3a3a3;
+  --text-faint: #737373;
+
+  /* Accent stays the same but feels calmer via ring/focus */
+  --focus: color-mix(in oklab, var(--accent) 48%, white);
+  --ring: color-mix(in oklab, var(--accent) 22%, transparent);
+
+  --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-2: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
